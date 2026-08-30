@@ -27,12 +27,21 @@
             </button>
             <div class="collapse navbar-collapse" id="nav">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#works">Mes réalisations</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#certs">Certificats</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#prices">Tarifs</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contacts">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#works" data-i18n="nav_works">Mes réalisations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certs" data-i18n="nav_certs">Certificats</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#prices" data-i18n="nav_prices">Tarifs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts" data-i18n="nav_contact">Contact</a></li>
                 </ul>
+                <div class="dropdown ms-lg-3">
+                    <button class="btn btn-sm btn-pink dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false"><i class="bi bi-globe2 me-1"></i><span id="langLabel">FR</span></button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#" data-lang="fr">Français</a></li>
+                        <li><a class="dropdown-item" href="#" data-lang="ru">Русский</a></li>
+                        <li><a class="dropdown-item" href="#" data-lang="ka">ქართული</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
     </nav>
@@ -42,10 +51,10 @@
         <div class="container">
             <div class="row align-items-center g-4">
                 <div class="col-12 col-lg-7">
-                    <h1 class="display-5 fw-bold mb-3">Manucure, vernis gel et nail art —
+                    <h1 class="display-5 fw-bold mb-3" data-i18n="hero_title">Manucure, vernis gel et nail art —
                         <span class="text-pink">avec qualité et passion</span>
                     </h1>
-                    <p class="lead">Approche personnalisée, hygiène irréprochable et couleurs tendance. Prenez rendez-vous en ligne ou par téléphone.</p>
+                    <p class="lead" data-i18n="hero_subtitle">Approche personnalisée, hygiène irréprochable et couleurs tendance. Prenez rendez-vous en ligne ou par téléphone.</p>
                 </div>
                 <div class="col-12 col-lg-5 text-center">
                     <img src="img/first.png"
@@ -58,7 +67,7 @@
     <!-- À PROPOS -->
     <section id="about" class="py-5">
         <div class="container">
-            <h2 class="section-title">À propos de moi</h2>
+            <h2 class="section-title" data-i18n="about_title">À propos de moi</h2>
             <div class="row g-4 align-items-center">
                 <!-- IMPORTANT: sur md occupe 12 colonnes; sur lg divisé en 2 colonnes -->
                 <div class="col-12 col-md-12 col-lg-6 text-center">
@@ -67,14 +76,14 @@
                 </div>
                 <div class="col-12 col-md-12 col-lg-6">
                     <h3 class="fw-semibold">Jacqueline</h3>
-                    <p>Prothésiste ongulaire certifiée spécialisée en manucure et pédicure. Je pratique la manucure classique,
+                    <p data-i18n="about_text">Prothésiste ongulaire certifiée spécialisée en manucure et pédicure. Je pratique la manucure classique,
                         combinée et à la ponceuse, pose de vernis gel, renforcement, remodelage et nail art.
                     </p>
                     <ul class="list-unstyled">
-                        <li class="mb-2"><i class="bi bi-check-circle text-pink me-2"></i> Matériel jetable et instruments stérilisés</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-pink me-2"></i> Large gamme de couleurs tendance</li>
+                        <li class="mb-2"><i class="bi bi-check-circle text-pink me-2"></i><span data-i18n="about_li1">Matériel jetable et instruments stérilisés</span></li>
+                        <li class="mb-2"><i class="bi bi-check-circle text-pink me-2"></i><span data-i18n="about_li2">Large gamme de couleurs tendance</span></li>
                     </ul>
-                    <a href="#contacts" class="btn btn-pink"><i class="bi bi-calendar-check"></i> Prendre RDV</a>
+                    <a href="#contacts" class="btn btn-pink"><i class="bi bi-calendar-check"></i> <span data-i18n="about_cta">Prendre RDV</span></a>
                 </div>
             </div>
         </div>
@@ -83,7 +92,7 @@
     <!-- MES RÉALISATIONS -->
 <section id="works" class="py-5 bg-light-section">
         <div class="container">
-            <h2 class="section-title">Mes réalisations</h2>
+            <h2 class="section-title" data-i18n="works_title">Mes réalisations</h2>
 
             <div class="gallery-wrap">
                 <div class="gallery-horizontal" id="worksGallery">
@@ -111,13 +120,13 @@
     <!-- CERTIFICATS -->
     <section id="certs" class="py-5">
         <div class="container">
-            <h2 class="section-title">Certificats</h2>
+            <h2 class="section-title" data-i18n="certs_title">Certificats</h2>
             <div class="row justify-content-center">
                 <div class="col-12 col-md-8 col-lg-6">
                     <div class="card border-0 rounded-4 shadow-soft">
                         <img src="img/cert.jpeg" class="card-img-top" alt="Certificat" />
                         <div class="card-body text-center">
-                            <h6 class="card-title mb-0">Certificat professionnel</h6>
+                            <h6 class="card-title mb-0" data-i18n="cert_title">Certificat professionnel</h6>
                         </div>
                     </div>
                 </div>
@@ -128,46 +137,46 @@
     <!-- TARIFS -->
     <section id="prices" class="py-5 bg-light-section">
         <div class="container">
-            <h2 class="section-title">Tarifs</h2>
+            <h2 class="section-title" data-i18n="prices_title">Tarifs</h2>
             <div class="row g-4">
                 <div class="col-12 col-lg-8">
                     <div class="table-responsive rounded-4 shadow-soft">
                         <table class="table table-white align-middle mb-0">
                             <thead class="table-light">
                                 <tr>
-                                    <th>Prestation</th>
-                                    <th class="text-center">Durée</th>
-                                    <th class="text-end">Prix</th>
+                                    <th data-i18n="th_service">Prestation</th>
+                                    <th class="text-center" data-i18n="th_duration">Durée</th>
+                                    <th class="text-end" data-i18n="th_price">Prix</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td>Manucure russe</td>
+                                    <td data-i18n="row_russe">Manucure russe</td>
                                     <td class="text-center">2 H 30 min</td>
                                     <td class="text-end">30 €</td>
                                 </tr>
                                 <tr>
-                                    <td>Chablon</td>
+                                    <td data-i18n="row_chablon">Chablon</td>
                                     <td class="text-center">2 H 30 min ou plus</td>
                                     <td class="text-end">25 €</td>
                                 </tr>
                                 <tr>
-                                    <td>Gel sur ongles naturels</td>
+                                    <td data-i18n="row_gel">Gel sur ongles naturels</td>
                                     <td class="text-center">2 H</td>
                                     <td class="text-end">25 €</td>
                                 </tr>
                                 <tr>
-                                    <td>Manucure de nettoyage des ongles</td>
+                                    <td data-i18n="row_clean">Manucure de nettoyage des ongles</td>
                                     <td class="text-center">15 min</td>
                                     <td class="text-end">10 €</td>
                                 </tr>
                                 <tr>
-                                    <td>Vernis gel pour pédicure</td>
+                                    <td data-i18n="row_pedi">Vernis gel pour pédicure</td>
                                     <td class="text-center">2 H</td>
                                     <td class="text-end">25 €</td>
                                 </tr>
                                 <tr>
-                                    <td>Pose Gel avec Capsules avec french, baby-boomer, déco</td>
+                                    <td data-i18n="row_capsules">Pose Gel avec Capsules avec french, baby-boomer, déco</td>
                                     <td class="text-center">2 H</td>
                                     <td class="text-end">30 €</td>
                                 </tr>
@@ -179,11 +188,11 @@
 
                 <div class="col-12 col-lg-4">
                     <div class="p-4 rounded-4 promo-card h-100 shadow-soft">
-                        <h5 class="fw-bold">Réductions et promotions</h5>
+                        <h5 class="fw-bold" data-i18n="promo_title">Réductions et promotions</h5>
                         <ul class="mb-0">
-                            <li>Première visite — <strong>-10%</strong></li>
-                            <li>Parrainage avec une amie — <strong>-15%</strong></li>
-                            <li>Forfait prestations — <span class="badge price-badge">tarif préférentiel</span></li>
+                            <li data-i18n="promo_1">Première visite — <strong>-10%</strong></li>
+                            <li data-i18n="promo_2">Parrainage avec une amie — <strong>-15%</strong></li>
+                            <li data-i18n="promo_3">Forfait prestations — <span class="badge price-badge">tarif préférentiel</span></li>
                         </ul>
                     </div>
                 </div>
@@ -194,26 +203,26 @@
     <!-- CONTACT -->
     <section id="contacts" class="py-5">
         <div class="container">
-            <h2 class="section-title">Contact</h2>
+            <h2 class="section-title" data-i18n="contact_title">Contact</h2>
             <div class="row g-4">
                 <div class="col-12 col-lg-5">
                     <div class="p-4 rounded-4 border h-100">
-                        <h5 class="fw-semibold mb-3">Rendez-vous et adresse</h5>
+                        <h5 class="fw-semibold mb-3" data-i18n="contact_info_title">Rendez-vous et adresse</h5>
                         <p class="mb-2"><i class="bi bi-telephone text-pink me-2"></i> <a href="tel:0766045505"
                                 class="link-dark">07 66 04 55 05</a></p>
                         <p class="mb-2"><i class="bi bi-instagram text-pink me-2"></i> <a
                                 href="https://www.instagram.com/jacqueline_ongles_nancy/" class="link-dark"
                                 target="_blank">Instagram</a></p>
                         <p class="mb-2"><i class="bi bi-whatsapp text-pink me-2"></i> <a
-                                href="https://wa.me/33766045505" class="link-dark"
-                                target="_blank">Écrire sur WhatsApp</a></p>
+                                href="https://wa.me/33766045505" class="link-dark" target="_blank"
+                                data-i18n="contact_wa">Écrire sur WhatsApp</a></p>
                         <p class="mb-3"><i class="bi bi-geo-alt text-pink me-2"></i> 54140 Jarville-la-Malgrange</p>
-                        <p class="small text-muted mb-0">Je travaille sur rendez-vous uniquement. Merci de me prévenir en cas de retard.</p>
+                        <p class="small text-muted mb-0" data-i18n="contact_note">Je travaille sur rendez-vous uniquement. Merci de me prévenir en cas de retard.</p>
                     </div>
                 </div>
                 <div class="col-12 col-lg-7">
                     <div class="p-4 rounded-4 border h-100">
-                        <h5 class="fw-semibold mb-3">Envoyer un message</h5>
+                        <h5 class="fw-semibold mb-3" data-i18n="form_title">Envoyer un message</h5>
 <form action="https://formsubmit.co/jaklinasadoeva09@gmail.com" method="POST">
     <!-- Скрытые настройки -->
     <input type="hidden" name="_next" value="https://jacqueline-ongles.github.io/merci.html">
@@ -222,20 +231,30 @@
 
     <div class="row g-3">
         <div class="col-12 col-md-6">
-            <label class="form-label">Prénom</label>
-            <input type="text" class="form-control" name="name" placeholder="Votre prénom" required>
+            <label class="form-label" data-i18n="form_name">Prénom</label>
+            <input type="text" class="form-control" name="name" placeholder="Votre prénom" required
+                data-i18n-placeholder="ph_name">
         </div>
         <div class="col-12 col-md-6">
-            <label class="form-label">Téléphone</label>
+            <label class="form-label" data-i18n="form_tel">Téléphone</label>
             <input type="tel" class="form-control" name="tel" placeholder="+33 (_) __-__-__-__" required>
         </div>
         <div class="col-12">
-            <label class="form-label">Message</label>
+            <label class="form-label" data-i18n="form_message">Message</label>
+            <div class="service-tags mb-2">
+                <button type="button" class="service-tag" data-price="30 €" data-i18n="row_russe">Manucure russe</button>
+                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_chablon">Chablon</button>
+                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_gel">Gel sur ongles naturels</button>
+                <button type="button" class="service-tag" data-price="10 €" data-i18n="row_clean">Manucure de nettoyage des ongles</button>
+                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_pedi">Vernis gel pour pédicure</button>
+                <button type="button" class="service-tag" data-price="30 €" data-i18n="row_capsules">Pose Gel avec Capsules avec french, baby-boomer, déco</button>
+            </div>
             <textarea name="message" class="form-control" rows="4"
-                placeholder="Décrivez brièvement la prestation souhaitée" required></textarea>
+                placeholder="Décrivez brièvement la prestation souhaitée" required
+                data-i18n-placeholder="ph_message"></textarea>
         </div>
         <div class="col-12">
-            <button type="submit" class="btn btn-pink">Envoyer</button>
+            <button type="submit" class="btn btn-pink"><i class="bi bi-send me-1"></i><span data-i18n="form_submit">Envoyer</span></button>
         </div>
     </div>
 </form>
@@ -248,7 +267,7 @@
 
     <footer class="py-4">
         <div class="container text-center">
-            <strong>Jacqueline Ongles Nancy</strong> © <span id="year"></span>
+            <strong>Jacqueline Ongles Nancy</strong> © 2025<span id="year"></span>
         </div>
     </footer>
 
@@ -260,6 +279,8 @@
             aria-label="Instagram"><i class="bi bi-instagram"></i></a>
         <a href="https://wa.me/33766045505" class="social-float-btn" target="_blank" aria-label="WhatsApp"><i
                 class="bi bi-whatsapp"></i></a>
+        <a href="#" class="social-float-btn" data-bs-toggle="modal" data-bs-target="#shareModal"
+            aria-label="Partager"><i class="bi bi-share"></i></a>
     </div>
 
     <!-- Модальное окно с адресом -->
@@ -267,16 +288,16 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title" id="addressModalLabel">Notre adresse</h5>
+                    <h5 class="modal-title" id="addressModalLabel" data-i18n="modal_title">Notre adresse</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
                     <p class="mb-0"><i class="bi bi-geo-alt text-pink me-2"></i>54140 Jarville-la-Malgrange</p>
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-i18n="modal_close">Fermer</button>
                     <a href="https://www.google.com/maps/search/?api=1&query=54140+Jarville-la-Malgrange"
-                        class="btn btn-pink" target="_blank"><i class="bi bi-geo-alt me-1"></i>Ouvrir dans Google Maps</a>
+                        class="btn btn-pink" target="_blank"><i class="bi bi-geo-alt me-1"></i><span data-i18n="modal_open_maps">Ouvrir dans Google Maps</span></a>
                 </div>
             </div>
         </div>
@@ -286,11 +307,35 @@
     <button class="back-to-top" id="backToTop" aria-label="Retour en haut"><i class="bi bi-arrow-up"></i></button>
 
 
+    <!-- Модальное окно "Поделиться" -->
+    <div class="modal fade" id="shareModal" tabindex="-1" aria-labelledby="shareModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="shareModalLabel" data-i18n="share_title">Partager la page</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div id="qrcode" class="d-inline-block mb-3"></div>
+                    <p class="small text-muted mb-3" data-i18n="share_hint">Scannez le code QR pour ouvrir le site</p>
+                    <div class="d-flex gap-2 justify-content-center align-items-center">
+                        <input type="text" id="shareUrl" class="form-control" readonly>
+                        <button type="button" class="btn btn-pink" id="copyUrlBtn" data-i18n="share_copy">Copier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/davidshimjs/qrcodejs/qrcode.min.js"></script>
+    <script src="lang.js"></script>
     <script>
-        // Année courante dans le footer
-        document.getElementById('year').textContent = new Date().getFullYear();
+        // Год создания — 2025, дальше обновляется автоматически
+        var currentYear = new Date().getFullYear();
+        document.getElementById('year').textContent = currentYear > 2025 ? '–' + currentYear : '';
 
         // Кнопка "наверх"
         var backToTop = document.getElementById('backToTop');
@@ -319,6 +364,68 @@
         });
         galleryPrev.addEventListener('click', function () {
             gallery.scrollBy({ left: -gallery.clientWidth, behavior: 'smooth' });
+        });
+
+        // QR-код для шаринга
+        var shareModal = document.getElementById('shareModal');
+        var qrGenerated = false;
+        shareModal.addEventListener('shown.bs.modal', function () {
+            if (qrGenerated) return;
+            qrGenerated = true;
+            var url = window.location.href;
+            document.getElementById('shareUrl').value = url;
+            if (window.QRCode) {
+                new QRCode(document.getElementById('qrcode'), {
+                    text: url,
+                    width: 200,
+                    height: 200,
+                    colorDark: '#3b2e2a',
+                    colorLight: '#ffffff'
+                });
+            }
+        });
+
+        // Копирование ссылки
+        document.getElementById('copyUrlBtn').addEventListener('click', function () {
+            var input = document.getElementById('shareUrl');
+            var url = input.value;
+            function done() {
+                var btn = document.getElementById('copyUrlBtn');
+                var original = btn.textContent;
+                btn.textContent = '✓';
+                setTimeout(function () { btn.textContent = original; }, 1500);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(done).catch(function () {
+                    input.select();
+                    document.execCommand('copy');
+                    done();
+                });
+            } else {
+                input.select();
+                document.execCommand('copy');
+                done();
+            }
+        });
+
+        // Теги услуг → добавление в поле message
+        var msgField = document.querySelector('textarea[name="message"]');
+        document.querySelectorAll('.service-tag').forEach(function (tag) {
+            tag.addEventListener('click', function () {
+                var name = this.textContent.trim();
+                var price = this.getAttribute('data-price') || '';
+                var greeting = (window.__t && window.__t('msg_greeting')) || '';
+                var current = msgField.value.trim();
+
+                if (!current && greeting) {
+                    msgField.value = greeting;
+                }
+
+                var line = '- ' + name + (price ? ' — ' + price : '');
+                msgField.value = (msgField.value ? msgField.value + '\n' : '') + line;
+
+                msgField.focus();
+            });
         });
     </script>
 

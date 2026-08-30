@@ -68,6 +68,24 @@
             box-shadow: 0 8px 20px rgba(0,0,0,0.3);
         }
 
+        .merci-lang {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .merci-lang .btn-pink {
+            background-color: var(--accent-pink);
+            border-color: var(--accent-pink);
+            color: var(--text-light);
+        }
+
+        .merci-lang .dropdown-item.active {
+            background-color: var(--card-bg);
+            color: var(--text-dark);
+        }
+
         /* Анимации */
         @keyframes fadeIn {
             from {opacity: 0; transform: scale(0.9);}
@@ -87,18 +105,32 @@
     </style>
 </head>
 <body>
+    <!-- Переключатель языка -->
+    <div class="merci-lang">
+        <div class="dropdown">
+            <button class="btn btn-sm btn-pink dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                aria-expanded="false"><i class="bi bi-globe2 me-1"></i><span id="langLabel">FR</span></button>
+            <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#" data-lang="fr">Français</a></li>
+                <li><a class="dropdown-item" href="#" data-lang="ru">Русский</a></li>
+                <li><a class="dropdown-item" href="#" data-lang="ka">ქართული</a></li>
+            </ul>
+        </div>
+    </div>
+
     <div class="container merci-container">
         <!-- Гифка -->
         <img src="img/jj.jpeg" alt="Merci">
 
         <!-- Текст благодарности -->
-        <h2>Merci beaucoup pour votre message !<br>Je reviendrai vers vous aussi vite que possible.</h2>
+        <h2 data-i18n="merci_text">Merci beaucoup pour votre message !<br>Je reviendrai vers vous aussi vite que possible.</h2>
 
         <!-- Кнопка возврата -->
-        <a href="index.html" class="btn btn-light btn-lg">Retour à la page principale</a>
+        <a href="index.html" class="btn btn-light btn-lg" data-i18n="merci_btn">Retour à la page principale</a>
     </div>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lang.js"></script>
 </body>
 </html>
