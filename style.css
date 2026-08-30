@@ -220,6 +220,39 @@
             color: var(--text-light) !important;
         }
 
+        /* Промо-карточка */
+        .promo-card h5 {
+            font-size: 1.4rem;
+        }
+
+        .promo-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.2rem;
+            line-height: 1.35;
+        }
+
+        .promo-icon {
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background-color: var(--accent-pink);
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+        }
+
+        .promo-divider {
+            border: none;
+            border-top: 1px solid rgba(245, 235, 230, 0.3);
+            opacity: 1;
+            margin: 1rem 0;
+        }
+
         .link-dark {
             color: var(--text-dark) !important;
             text-decoration: none;

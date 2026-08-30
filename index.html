@@ -152,33 +152,65 @@
                             <tbody>
                                 <tr>
                                     <td data-i18n="row_russe">Manucure russe</td>
-                                    <td class="text-center">2 H 30 min</td>
+                                    <td class="text-center" data-i18n="dur_2h30">2 H 30 min</td>
                                     <td class="text-end">30 €</td>
                                 </tr>
                                 <tr>
-                                    <td data-i18n="row_chablon">Chablon</td>
-                                    <td class="text-center">2 H 30 min ou plus</td>
+                                    <td data-i18n="row_chablon">Pose chablon / Extension au chablon</td>
+                                    <td class="text-center" data-i18n="dur_2h30_plus">2 H 30 min ou plus</td>
+                                    <td class="text-end" data-i18n="price_from_25">à partir de 25 €</td>
+                                </tr>
+                                <tr>
+                                    <td data-i18n="row_gel">Renforcement au gel sur ongles naturels</td>
+                                    <td class="text-center" data-i18n="dur_2h">2 H</td>
                                     <td class="text-end">25 €</td>
                                 </tr>
                                 <tr>
-                                    <td data-i18n="row_gel">Gel sur ongles naturels</td>
-                                    <td class="text-center">2 H</td>
-                                    <td class="text-end">25 €</td>
-                                </tr>
-                                <tr>
-                                    <td data-i18n="row_clean">Manucure de nettoyage des ongles</td>
-                                    <td class="text-center">15 min</td>
+                                    <td data-i18n="row_clean">Manucure express</td>
+                                    <td class="text-center" data-i18n="dur_15min">15 min</td>
                                     <td class="text-end">10 €</td>
                                 </tr>
                                 <tr>
-                                    <td data-i18n="row_pedi">Vernis gel pour pédicure</td>
-                                    <td class="text-center">2 H</td>
-                                    <td class="text-end">25 €</td>
+                                    <td data-i18n="row_pedi">Pédicure + semi-permanent</td>
+                                    <td class="text-center" data-i18n="dur_2h">2 H</td>
+                                    <td class="text-end">30 €</td>
                                 </tr>
                                 <tr>
-                                    <td data-i18n="row_capsules">Pose Gel avec Capsules avec french, baby-boomer, déco</td>
-                                    <td class="text-center">2 H</td>
+                                    <td>
+                                        <span data-i18n="row_capsules">Pose américaine / Gel avec capsules</span>
+                                        <div class="small text-muted" data-i18n="row_capsules_note">French, baby-boomer et décoration inclus</div>
+                                    </td>
+                                    <td class="text-center" data-i18n="dur_2h">2 H</td>
                                     <td class="text-end">30 €</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="table-responsive rounded-4 shadow-soft mt-4">
+                        <table class="table table-white align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th data-i18n="options_title">Options</th>
+                                    <th class="text-end" data-i18n="th_price">Prix</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-i18n="opt_depose">Dépose ancienne pose</td>
+                                    <td class="text-end">5 €</td>
+                                </tr>
+                                <tr>
+                                    <td data-i18n="opt_renforcement">Renforcement / nivellement</td>
+                                    <td class="text-end">10 €</td>
+                                </tr>
+                                <tr>
+                                    <td data-i18n="opt_french">French / Baby-boomer</td>
+                                    <td class="text-end">5 €</td>
+                                </tr>
+                                <tr>
+                                    <td data-i18n="opt_nailart">Nail art</td>
+                                    <td class="text-end" data-i18n="price_from_5">à partir de 5 €</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -187,13 +219,26 @@
 
 
                 <div class="col-12 col-lg-4">
-                    <div class="p-4 rounded-4 promo-card h-100 shadow-soft">
-                        <h5 class="fw-bold" data-i18n="promo_title">Réductions et promotions</h5>
-                        <ul class="mb-0">
-                            <li data-i18n="promo_1">Première visite — <strong>-10%</strong></li>
-                            <li data-i18n="promo_2">Parrainage avec une amie — <strong>-15%</strong></li>
-                            <li data-i18n="promo_3">Forfait prestations — <span class="badge price-badge">tarif préférentiel</span></li>
-                        </ul>
+                    <div class="p-4 rounded-4 promo-card h-100 shadow-soft d-flex flex-column">
+                        <h5 class="fw-bold d-flex align-items-center">
+                            <i class="bi bi-stars me-2"></i><span data-i18n="promo_title">Réductions et promotions</span>
+                        </h5>
+                        <div class="promo-items flex-grow-1 d-flex flex-column justify-content-around">
+                            <div class="promo-item">
+                                <span class="promo-icon"><i class="bi bi-percent"></i></span>
+                                <span data-i18n="promo_1">Première visite — <strong>-10%</strong></span>
+                            </div>
+                            <hr class="promo-divider">
+                            <div class="promo-item">
+                                <span class="promo-icon"><i class="bi bi-people"></i></span>
+                                <span data-i18n="promo_2">Parrainage avec une amie — <strong>-15%</strong></span>
+                            </div>
+                            <hr class="promo-divider">
+                            <div class="promo-item">
+                                <span class="promo-icon"><i class="bi bi-gift"></i></span>
+                                <span data-i18n="promo_3">Forfait prestations — <span class="badge price-badge">tarif préférentiel</span></span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -243,11 +288,15 @@
             <label class="form-label" data-i18n="form_message">Message</label>
             <div class="service-tags mb-2">
                 <button type="button" class="service-tag" data-price="30 €" data-i18n="row_russe">Manucure russe</button>
-                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_chablon">Chablon</button>
-                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_gel">Gel sur ongles naturels</button>
-                <button type="button" class="service-tag" data-price="10 €" data-i18n="row_clean">Manucure de nettoyage des ongles</button>
-                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_pedi">Vernis gel pour pédicure</button>
-                <button type="button" class="service-tag" data-price="30 €" data-i18n="row_capsules">Pose Gel avec Capsules avec french, baby-boomer, déco</button>
+                <button type="button" class="service-tag" data-price-key="price_from_25" data-i18n="row_chablon">Pose chablon / Extension au chablon</button>
+                <button type="button" class="service-tag" data-price="25 €" data-i18n="row_gel">Renforcement au gel sur ongles naturels</button>
+                <button type="button" class="service-tag" data-price="10 €" data-i18n="row_clean">Manucure express</button>
+                <button type="button" class="service-tag" data-price="30 €" data-i18n="row_pedi">Pédicure + semi-permanent</button>
+                <button type="button" class="service-tag" data-price="30 €" data-i18n="row_capsules">Pose américaine / Gel avec capsules</button>
+                <button type="button" class="service-tag" data-price="5 €" data-i18n="opt_depose">Dépose ancienne pose</button>
+                <button type="button" class="service-tag" data-price="10 €" data-i18n="opt_renforcement">Renforcement / nivellement</button>
+                <button type="button" class="service-tag" data-price="5 €" data-i18n="opt_french">French / Baby-boomer</button>
+                <button type="button" class="service-tag" data-price-key="price_from_5" data-i18n="opt_nailart">Nail art</button>
             </div>
             <textarea name="message" class="form-control" rows="4"
                 placeholder="Décrivez brièvement la prestation souhaitée" required
@@ -414,6 +463,8 @@
             tag.addEventListener('click', function () {
                 var name = this.textContent.trim();
                 var price = this.getAttribute('data-price') || '';
+                var priceKey = this.getAttribute('data-price-key');
+                if (priceKey && window.__t) price = window.__t(priceKey) || price;
                 var greeting = (window.__t && window.__t('msg_greeting')) || '';
                 var current = msgField.value.trim();
 
